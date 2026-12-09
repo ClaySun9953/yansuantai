@@ -1,0 +1,7 @@
+# Yansuantai runtime dependencies (6, all imported by the app)
+streamlit==1.62.0
+ephem==4.2.1
+lunar-python==1.4.8
+pytz==2026.3.post1
+timezonefinder==8.3.0
+requests==2.34.2
